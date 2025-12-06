@@ -76,7 +76,7 @@ var dict = point.Adapt<Dictionary<string, int>>();
 dict["Y"].ShouldBe(3);
 ```
 
-###Example for record types
+### Example for record types
 	
 ```csharp
 class Person {
